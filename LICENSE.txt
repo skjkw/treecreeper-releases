@@ -1,0 +1,15 @@
+Treecreeper 使用許諾
+
+Copyright (c) 2026 skjkw. All rights reserved.
+
+1. Treecreeper（以下「本ソフトウェア」）は、個人でも業務でも無償で使用できます。
+2. 権利者の許可なく、本ソフトウェアを転載、再配布、販売、貸与、改変することはできません。
+   ただし、自分で使うための複製と、法律で認められている行為は妨げません。
+3. 本ソフトウェアに含まれる第三者のソフトウェアには、それぞれのライセンスが適用され、
+   上の制限は適用されません。一覧は LICENSES.html にあります。
+4. 本ソフトウェアは現状のまま提供され、動作や特定の目的への適合を保証しません。法律で
+   認められる範囲で、権利者は使用によって生じた損害の責任を負いません。
+
+In short: free to use, for private and business purposes. Redistribution, sale and modification
+need permission. Third-party components stay under their own licenses (see LICENSES.html).
+Provided "as is", without warranty of any kind.
